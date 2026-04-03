@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-sky: #5bb8f5;
+  --brand-sun: #ffd166;
+  --brand-grass: #06d6a0;
+  --brand-coral: #ef476f;
+  --brand-purple: #7b5ea7;
+  --brand-cream: #fff8f0;
+  --brand-dark: #1a1a2e;
+  color: var(--brand-dark);
+  background: linear-gradient(180deg, #74c9ff 0%, #3f7bdb 52%, #1a1a2e 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: 'Nunito', sans-serif;
+  background: linear-gradient(180deg, #74c9ff 0%, #3f7bdb 52%, #1a1a2e 100%);
+  color: var(--brand-dark);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(255, 255, 255, 0.24), transparent 34%),
+    radial-gradient(circle at top right, rgba(255, 209, 102, 0.18), transparent 28%),
+    linear-gradient(180deg, rgba(116, 201, 255, 0.96) 0%, rgba(78, 128, 228, 0.95) 46%, rgba(26, 26, 46, 1) 100%);
+}
+
+.cloud {
+  position: absolute;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.7);
+  filter: blur(0.2px);
+  animation: cloud 24s linear infinite;
+}
+
+.cloud::before,
+.cloud::after {
+  content: '';
+  position: absolute;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+}
+
+.cloud::before {
+  width: 62%;
+  height: 100%;
+  left: 10%;
+  top: -44%;
+}
+
+.cloud::after {
+  width: 40%;
+  height: 78%;
+  right: 10%;
+  top: -26%;
+}
+
+.glass-panel {
+  backdrop-filter: blur(14px);
+  background: rgba(255, 248, 240, 0.9);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@keyframes cloud {
+  0% {
+    transform: translateX(-20vw);
+  }
+  100% {
+    transform: translateX(120vw);
+  }
+}
